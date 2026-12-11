@@ -46,7 +46,9 @@
 		},
 		"ext.wrGoogleSearch.special": {
 			"scripts": "ext.wrGoogleSearch.special.js",
-			"dependencies": "mediawiki.util",
+			"dependencies": "mediawiki.util"
+		},
+		"ext.wrGoogleSearch.special.styles": {
 			"styles": [
 				"ext.wrGoogleSearch.special.less"
 			]

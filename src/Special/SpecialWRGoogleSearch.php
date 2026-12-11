@@ -68,7 +68,7 @@ class SpecialWRGoogleSearch extends SpecialPage {
 		$this->setupPage( $term );
 
 		$out = $this->getOutput();
-		$out->addModuleStyles( 'ext.wrGoogleSearch.special' );
+		$out->addModuleStyles( 'ext.wrGoogleSearch.special.styles' );
 		$out->addModules( 'ext.wrGoogleSearch.special' );
 
 		// The term may come from the subpage as well as from 'q'
